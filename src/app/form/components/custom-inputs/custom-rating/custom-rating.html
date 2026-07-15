@@ -1,0 +1,13 @@
+@if (ngControl) {
+  <div class="flex items-center">
+    @for (valueInArr of [1, 2, 3, 4, 5]; track valueInArr) {
+      <div class="flex items-center gap-2">
+        <p-radiobutton [value]="valueInArr"
+                       [formControl]="$any(ngControl.control)"
+                       [invalid]="invalid()"
+        />
+        <label [for]="valueInArr"> {{ valueInArr }} </label>
+      </div>
+    }
+  </div>
+}
