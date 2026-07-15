@@ -8,7 +8,7 @@ import { ButtonModule } from 'primeng/button';
 @Component({
   selector: 'dynamic-form',
   template: `
-    <form [formGroup]="form()" class="">
+    <form [formGroup]="form()">
       @for (control of controlsConfig(); track control.id) {
         <ng-container
           [ngComponentOutlet]="controlOutlet.component(control.type) | async"
